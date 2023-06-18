@@ -1,0 +1,1 @@
+[Blog WSRicardo](https://wsricardo.blogspot.com)
